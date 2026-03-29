@@ -1,0 +1,31 @@
+# Medical Form Filling Prototype via Streamlit
+
+Build a smart, zero-wait medical form filling system that uses stored patient history (derived from [train.dat](file:///c:/Users/NIBEDITA/OneDrive/Desktop/project/train.dat)) to auto-populate forms, highlighting the "Emergency Use Case" where speed is critical.
+
+## Proposed Changes
+
+### [NEW] app.py
+- **Core Strategy**: Use Streamlit for the frontend.
+- **Data Engine**: A Python dictionary acting as a 'Patient Database', populated with realistic scenarios extracted from [train.dat](file:///c:/Users/NIBEDITA/OneDrive/Desktop/project/train.dat).
+- **UI/UX**: 
+    - Custom CSS for a clinical, professional theme.
+    - Inline auto-fill triggered by `st.text_input`'s value.
+    - Conditional highlighting for auto-filled fields.
+- **Features**:
+    - **Emergency Mode**: Pre-sets the "Jack Wilson" name to demonstrate the 2-second fill.
+    - **Explainable AI**: A dedicated section explaining the risk score (e.g., "High Risk due to chronic heart condition mentioned in records").
+    - **Export**: Options to download the final record in JSON or PDF format.
+
+## Verification Plan
+
+### Automated Tests
+- `python -m pytest tests/test_data_parsing.py`: (Optional) Verify [train.dat](file:///c:/Users/NIBEDITA/OneDrive/Desktop/project/train.dat) snippet parsing if logic is complex.
+- `streamlit run app.py`: Manual inspection of the UI and auto-fill logic.
+
+### Manual Verification
+1. Open the app via `streamlit run app.py`.
+2. Type "Jack Wilson" in the Patient Name field.
+3. Observe all fields auto-filling and the "Form Auto-Filled!" message.
+4. Fill in "Today's Chief Complaint" with "Severe chest pain".
+5. Click "Submit" and verify the summary and Export options.
+6. Check the "Explainable AI" section for correct reasoning.

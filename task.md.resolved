@@ -1,0 +1,8 @@
+# Task: Medical Form Filling Prototype
+
+- [/] Planning Phase (Task & Implementation Plan)
+- [ ] UI/UX Design (Streamlit + CSS)
+- [ ] Patient History Integration (parsing [train.dat](file:///c:/Users/NIBEDITA/OneDrive/Desktop/project/train.dat))
+- [ ] Auto-filling Logic & Emergency Case
+- [ ] Submission & Export Functionality
+- [ ] Verification & Demoing

@@ -1,0 +1,37 @@
+An Explainable Multi -Agent AI Framework for Intelligent Medical Form 
+Filling and Patient Risk Assessment  
+ 
+Project Description  
+In modern healthcare systems, clinicians spend significant time manually entering patient 
+information from prescriptions, discharge summaries, and identity documents into hospital 
+forms. This manual process is time -consuming, error -prone, and inefficient, especially during 
+emergencies. The proposed project introduces an Explainable Multi -Agent AI framework  
+that automates medical form filling and supports patient risk assessment in a transparent and 
+reliable manner.  
+The system is composed of multiple intelligent agents, each responsible for a specific task. A 
+Document Processing Agent  extracts text from scanned prescriptions, discharge summaries, 
+and IDs using OCR and NLP techniques. An Information Extraction Agent  identifies key 
+medical entities such as patient details, diagnoses, medications, allergies, and vital indicators. 
+A Summarization Agent  condenses lengthy medical histories into concise, clinically relevant 
+summaries.  
+Based on the extracted and summarized information, a Risk Assessment Agent  evaluates 
+patient condition severity using lightweight machine learning models and predefined clinical 
+rules. A Decision Recommendation Agent  then suggests appropriate care pathways, such as 
+emergency admission, specialist referral, or routine consultation. To ensure trust and usability, 
+an Explainability Agent  provides clear justifications for each risk prediction and 
+recommendation, highlighting influential features and extracted medical evidence.  
+The system is designed to be software -based, computationally efficient, and domain -agnostic, 
+making it adaptable across hospitals and healthcare workflows. By combining automation with 
+explainable decision support, this research aims to reduce clinician wo rkload, minimize data 
+entry errors, and improve patient safety while maintaining transparency in AI -driven medical 
+decisions.  
+Short Description  
+This project develops an explainable multi -agent AI system that automatically fills medical 
+forms from prescriptions and records, summarizes patient history, assesses health risks, and 
+recommends care pathways with clear, interpretable explanations for cli nicians.  
+Expected Outcomes  
+The system will deliver faster and error -free medical form filling, transparent patient risk 
+assessment, and explainable care recommendations. It will reduce clinician workload, improve 
+emergency response efficiency, and provide a trustworthy AI -based deci sion support 
+framework suitable for real -world healthcare environments.  
+ 
